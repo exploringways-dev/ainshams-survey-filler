@@ -36,23 +36,6 @@ Chrome may show a "developer mode extensions" warning when it restarts. That's n
 
 If you change the TA after filling, click the extension again so the answers are saved against the new TA.
 
-## How it works
-
-The popup injects a short script into the current tab. The script finds groups of radio buttons that share a `name` (and ARIA `radiogroup` elements), reads the number from each option, and clicks the one matching your chosen rating, firing the same `change` events a real click would, so the page registers the answer normally.
-
-Only groups with 3 to 10 options are touched. If a scale has no usable numbers, it is only filled when it has exactly 5 options. The extension uses just the `activeTab` and `scripting` permissions, so it runs only on the tab you're on, when you click it.
-
-## Limitations
-
-- Built and checked against the ASU questionnaire layout (native radio buttons named by question, values 1-5). Other layouts (stars, sliders, grids) may not work.
-- It doesn't read question text, so it can't tell if a statement is reverse-scored.
-- Multi-page surveys need a click on each page.
-- If the university changes the page, the extension may need an update. Issues and pull requests are welcome.
-
-## Please use it responsibly
-
-Course evaluations are how the university and instructors hear from students. Filling every answer with the same rating without reading them can make that feedback less useful, and your own university's rules may apply. This tool only saves clicks, and you're responsible for what you submit. Consider adjusting any answers that matter to you before pressing Send.
-
 ## Privacy
 
 The extension collects nothing, stores nothing, and sends nothing anywhere. It has no server and makes no network requests.
