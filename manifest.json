@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "ASU Survey Filler",
+  "version": "0.3",
+  "description": "Allows you to pick a Rating 1-5 or Random 4/5, Then Automatically fills the survey with said choice.",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_popup": "popup.html", "default_title": "ASU Survey Filler" }
+}
