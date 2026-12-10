@@ -63,4 +63,4 @@ Bug reports and pull requests are welcome. If a questionnaire layout doesn't wor
 
 ## License
 
-[MIT](LICENSE)
+This project is open-source under the MIT License.
