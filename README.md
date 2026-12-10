@@ -1,4 +1,4 @@
-# ASU Survey Helper
+# ASU Survey Filler
 
 A small Chrome/Edge extension that fills in the 1-5 rating questions on Ain Shams University (ASU) course and instructor questionnaires, so you don't have to click through each one by hand.
 
