@@ -18,9 +18,9 @@ It **never submits anything for you**. It only selects the rating buttons. You r
 
 
 
-Install the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/kgonahglpejgfhdjecaeillkaehjokdf?utm_source=item-share-cb).
-Click the ASU Survey Filler icon in your browser toolbar.
-Adjust rating if desired.
+1. Install the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/kgonahglpejgfhdjecaeillkaehjokdf?utm_source=item-share-cb).
+2. Click the ASU Survey Filler icon in your browser toolbar.
+3. Adjust rating if desired.
 
 
 ## Use
