@@ -16,15 +16,12 @@ It **never submits anything for you**. It only selects the rating buttons. You r
 
 ## Install
 
-The extension isn't on the Chrome Web Store, so you load it manually (takes about a minute):
 
-1. Download this repository (green **Code** button, then **Download ZIP**) and **unzip** it.
-2. Open `chrome://extensions` (or `edge://extensions`).
-3. Turn on **Developer mode** (top right).
-4. Click **Load unpacked** and select the folder that directly contains `manifest.json`.
-5. Pin **ASU Survey Helper** from the puzzle-piece menu so it's easy to reach.
 
-Chrome may show a "developer mode extensions" warning when it restarts. That's normal for extensions loaded this way.
+Install the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/kgonahglpejgfhdjecaeillkaehjokdf?utm_source=item-share-cb).
+Click the ASU Survey Filler icon in your browser toolbar.
+Adjust rating if desired.
+
 
 ## Use
 
